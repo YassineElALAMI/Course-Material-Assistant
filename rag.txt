@@ -1,0 +1,1 @@
+open RAG.ipynb in drive : https://drive.google.com/drive/folders/13fmoM8NlYx1NFD8Uo2z-yfV8Fn43-fG1?usp=drive_link
