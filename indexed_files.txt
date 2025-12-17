@@ -1,0 +1,7 @@
+0_Recommendar_Systems_part1.pdf
+3 Memory-based Collaborative Filtering-3-1-2.pdf
+Information_Retrieval_Models_Word2Vec_Eval ver 2.pdf
+Conceptual_Foundations_of_Text_Mining_and_Preprocessing_Steps ver2.pdf
+Text Mining_and_Web_Mining_Overview ver 2.pdf
+Understanding LLM Comprehensive overview and OpenAI API_Nfaoui.pdf
+large_language_models_overview_ver1.pdf
